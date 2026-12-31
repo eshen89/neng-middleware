@@ -34,3 +34,17 @@ Use `--profile demiurge` for authorized local AWS operations; verify account and
 CDK synth is not deployment evidence. Inspect diff before deploy; record the tested revision, CI run, stack status, alias versions and health. Validate signed-in reads and the fallback before cutover. Keep rollback URLs and prior versions until the new path is proven; the final gateway topology exposes only Gateway. Never automatically rerun a failed chat or uncertain external write.
 
 Trello is workflow priority, repository code is implementation truth. Do not move cards or comment without an explicit request. Gateway rollout/evidence lives in the sibling `neng-gateway/docs/`; report verified facts separately from pending checks.
+
+## Agent skills
+
+### Issue tracker
+
+Issues are cards on the shared Trello board "Neng" (`BFPeWFR8`), filtered by this repo's label. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default triage roles, used as Trello labels on the same board. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: `GLOSSARY.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
